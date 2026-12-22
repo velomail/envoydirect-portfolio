@@ -282,10 +282,11 @@ a {
    container around them. Only the form controls are glass. */
 .touchpoint-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+  grid-template-columns: minmax(0, 1fr) auto;
   column-gap: clamp(56px, 8vw, 112px);
   row-gap: 52px;
   align-items: start;
+  justify-items: center;
 }
 
 .signup h3,
@@ -304,6 +305,8 @@ a {
 
 .signup p {
   max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
   font-size: 18px;
   line-height: 1.5;
   color: var(--ink);
@@ -316,6 +319,8 @@ a {
   display: flex;
   gap: 6px;
   max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
   padding: 5px;
   border: 1px solid rgba(255, 255, 255, 0.9);
   border-radius: 16px;
@@ -409,7 +414,7 @@ a {
 }
 
 .contact-card a {
-  align-self: flex-start;
+  align-self: center;
   white-space: nowrap;
   font-size: 17px;
   font-weight: 600;
