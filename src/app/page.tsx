@@ -34,15 +34,15 @@ export default function HomePage() {
           </section>
           <section className="section building" id="building" aria-labelledby="building-title">
             <div className="building-inner">
-              <div className="building-page building-page-lead">
-                <div className="building-intro">
-                  <h2 id="building-title">What we’re building</h2>
-                  <p className="building-note">
-                    Technology and AI are moving faster than most people can follow. We build
-                    products that make that pace usable. Angel investors backing this work are
-                    invited to contact us below.
-                  </p>
-                </div>
+              <div className="building-intro">
+                <h2 id="building-title">What we’re building</h2>
+                <p className="building-note">
+                  Technology and AI are moving faster than most people can follow. We build products
+                  that make that pace usable. Angel investors backing this work are invited to
+                  contact us below.
+                </p>
+              </div>
+              <div className="building-page">
                 <div className="project-row">
                   <div className="project-copy">
                     <p className="project-name">Stay Connected</p>

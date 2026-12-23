@@ -284,10 +284,6 @@ a {
     justify-content: space-between;
   }
 
-  .building-page-lead {
-    display: contents;
-  }
-
   .building-intro {
     width: 100%;
   }
@@ -463,8 +459,7 @@ a {
     font-size: 39px;
   }
 
-  /* On phones the projects do not fit on one screen together, so each
-     one becomes its own full-screen snap page. */
+  /* On phones the heading and each project get their own full-screen snap page. */
   .building {
     display: block;
     min-height: 0;
@@ -477,6 +472,7 @@ a {
     margin: 0;
   }
 
+  .building-intro,
   .building-page {
     min-height: 100vh;
     min-height: 100dvh;
@@ -490,14 +486,18 @@ a {
     scroll-snap-stop: always;
   }
 
+  .building-intro .building-note {
+    margin-bottom: 0;
+  }
+
   .building-page + .building-page {
     margin-top: 0;
   }
 
-  /* Tighter spacing so the whole contact page fits on one phone screen. */
+  /* Equal padding so Contact Us sits in the middle of the phone screen. */
   .connect {
-    padding-top: 88px;
-    padding-bottom: 24px;
+    padding-top: 84px;
+    padding-bottom: 84px;
   }
 
   .connect-inner > h2 {
@@ -538,41 +538,22 @@ a {
   }
 }
 
-/* Shorter phones: the investor note sits above Stay Connected, so trim that
-   first project page until it fits on one screen again. */
+/* Shorter phones: keep each project page on one screen. */
 @media (max-width: 620px) and (max-height: 720px) {
+  .building-intro,
   .building-page {
     padding-top: 84px;
-    padding-bottom: 16px;
-  }
-
-  .building h2 {
-    margin-bottom: 8px;
-  }
-
-  .building-note {
-    margin-bottom: 10px;
-    font-size: 14px;
-    line-height: 1.35;
-  }
-
-  .project-name {
-    font-size: 34px;
-    margin-bottom: 8px;
-  }
-
-  .project-description {
-    font-size: 16px;
-    line-height: 1.4;
+    padding-bottom: 28px;
   }
 
   .project-visual {
-    width: min(64vw, 200px);
+    width: min(72vw, 250px);
   }
 }
 
 /* Small phones: trim the project pages so each still fits on one screen. */
 @media (max-width: 620px) and (max-height: 620px) {
+  .building-intro,
   .building-page {
     padding-top: 88px;
     padding-bottom: 24px;
@@ -586,8 +567,8 @@ a {
 /* Short phones (e.g. iPhone SE): tighten Contact Us so it fits one snap screen. */
 @media (max-width: 620px) and (max-height: 580px) {
   .connect {
-    padding-top: 64px;
-    padding-bottom: 12px;
+    padding-top: 72px;
+    padding-bottom: 72px;
   }
 
   .connect-inner > h2 {
