@@ -80,7 +80,7 @@ export default function HomePage() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      View in Chrome Web Store ↗
+                      View VeloMail in Chrome Web Store ↗
                     </a>
                   </div>
                   <img
@@ -100,7 +100,7 @@ export default function HomePage() {
                     </p>
                     <a
                       className="project-link"
-                      href="https://work-nearby-seven.vercel.app/jobs"
+                      href="https://work-nearby-seven.vercel.app/"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
