@@ -34,15 +34,21 @@ export default function HomePage() {
           </section>
           <section className="section building" id="building" aria-labelledby="building-title">
             <div className="building-inner">
-              <div className="building-page">
-                <h2 id="building-title">What we’re building</h2>
+              <div className="building-page building-page-lead">
+                <div className="building-intro">
+                  <h2 id="building-title">What we’re building</h2>
+                  <p className="building-note">
+                    Technology and AI are moving faster than most people can follow. We build
+                    products that make that pace usable. Angel investors backing this work are
+                    invited to contact us below.
+                  </p>
+                </div>
                 <div className="project-row">
                   <div className="project-copy">
                     <p className="project-name">Stay Connected</p>
                     <p className="project-description">
-                      Friendly tech help for older adults,
-                      <br />
-                      in plain language.
+                      Plain-language tech help for older adults, built for a world where AI keeps
+                      changing the rules.
                     </p>
                     <a
                       className="project-link"
@@ -65,7 +71,8 @@ export default function HomePage() {
                   <div className="project-copy">
                     <p className="project-name">VeloMail</p>
                     <p className="project-description">
-                      A Chrome extension for mobile email previews.
+                      A Chrome extension that shows the mobile email preview before a message is
+                      sent.
                     </p>
                     <a
                       className="project-link"
@@ -80,6 +87,30 @@ export default function HomePage() {
                     className="project-visual project-logo"
                     src="/velomail-icon.png"
                     alt="VeloMail icon with a white V on a light blue rounded square."
+                  />
+                </div>
+              </div>
+              <div className="building-page">
+                <div className="project-row">
+                  <div className="project-copy">
+                    <p className="project-name">Work Nearby</p>
+                    <p className="project-description">
+                      Local jobs for Ontario workers 50 and older, written clearly enough to act on
+                      this week.
+                    </p>
+                    <a
+                      className="project-link"
+                      href="https://work-nearby-seven.vercel.app/jobs"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Visit Work Nearby ↗
+                    </a>
+                  </div>
+                  <img
+                    className="project-visual project-logo"
+                    src="/work-nearby-logo.svg"
+                    alt="Work Nearby logo with a teal map pin on a pale rounded square."
                   />
                 </div>
               </div>
