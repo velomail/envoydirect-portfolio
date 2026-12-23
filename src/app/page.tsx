@@ -1,5 +1,3 @@
-import { NewsletterForm } from "@/components/newsletter-form";
-
 export default function HomePage() {
   return (
     <>
@@ -89,21 +87,10 @@ export default function HomePage() {
           </section>
           <section className="section connect" id="contact" aria-labelledby="contact-title">
             <div className="connect-inner">
-              <h2 id="contact-title">Stay in touch</h2>
-              <div className="touchpoint-grid">
-                <section className="signup" aria-labelledby="signup-title">
-                  <h3 id="signup-title">Follow what we’re building</h3>
-                  <p>
-                    A monthly note with fresh projects, useful product updates, and one practical
-                    tech tip to try.
-                  </p>
-                  <NewsletterForm />
-                </section>
-                <section className="contact-card" aria-labelledby="contact-option-title">
-                  <h3 id="contact-option-title">Contact</h3>
-                  <p>Questions or just want to say hello?</p>
-                  <a href="mailto:hello@envoydirect.co">hello@envoydirect.co&nbsp; ↗</a>
-                </section>
+              <h2 id="contact-title">Contact Us</h2>
+              <div className="contact-card">
+                <p>Questions or just want to say hello?</p>
+                <a href="mailto:hello@envoydirect.co">hello@envoydirect.co&nbsp; ↗</a>
               </div>
               <footer className="footer">
                 <a className="brand" href="#mission">
